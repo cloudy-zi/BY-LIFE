@@ -1,4 +1,4 @@
-<div align="center">
+<img width="854" height="480" alt="2026-12-31_09 56 48" src="https://github.com/user-attachments/assets/e9dc3bac-09ce-4e5e-bdcf-ea702abe7b4e" /><div align="center">
 
 # BY-life Shaderpack
 
@@ -22,13 +22,15 @@
 ## 实机预览（Screenshots）
 
 <!-- 发布 GitHub 后可将实机截图上传至 docs/images/ 或 GitHub Issues 并替换下方链接 -->
-| 清晨维纳斯带与日出 | 晶透海洋与玻璃/冰块反射 |
+| 清晨维纳斯带与日出 |
 | :---: | :---: |
-| *（待补充截图：Sunrise / Golden Hour）* | *（待补充截图：Ocean & Glass SSR）* |
+<img width="854" height="480" alt="2026-12-31_09 57 10" src="https://github.com/user-attachments/assets/c4e25dcd-268d-449f-aaeb-14cc88a141da" />
 
-| 夏冬银河与雪原极光 | 夜晚暖光、南瓜灯与熔岩 |
+
+| 夏冬银河与雪原极光 |
 | :---: | :---: |
-| *（待补充截图：Milky Way & Aurora）* | *（待补充截图：Night Lighting & Lava）* |
+<img width="854" height="480" alt="2026-12-31_09 56 48" src="https://github.com/user-attachments/assets/58c5888b-a30a-45d8-9b04-9a03b485e191" />
+
 
 ---
 
