@@ -1,5 +1,3 @@
-<img width="854" height="480" alt="2026-12-31_09 56 48" src="https://github.com/user-attachments/assets/e9dc3bac-09ce-4e5e-bdcf-ea702abe7b4e" /><div align="center">
-
 # BY-life Shaderpack
 
 **慢生活 · 治愈系 · 高帧率原版风 Minecraft 光影包**
